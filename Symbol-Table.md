@@ -12,6 +12,6 @@ The Symbol Table is implemented as a linked structure of Scope objects with an L
 
 ## Important Public Member Functions
 `pushScope` - Adds new scope to the stack. Increments `scopeLevel`.  
-`insert` - Adds new identifier to current scope.
-`find` - Finds and returns a reference to a SymbolType with a given name, if possible.
-`popScope` - Removes most recently pushed scope from the stack, if possible. Decrements `scopeLevel`.
+`insert` - Adds new identifier to current scope.  
+`find` - Finds and returns a reference to a SymbolType with a given name, if possible.  
+`popScope` - Removes most recently pushed scope from the stack, if possible. Decrements `scopeLevel`.  
